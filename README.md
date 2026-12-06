@@ -1,4 +1,4 @@
-# Assignment 3 – Hexadecimal to 7-Segment Decoder (Behavioral Modelling)
+# Hexadecimal to 7-Segment Decoder (Behavioral Modelling)
 
 ![Verilog](https://img.shields.io/badge/HDL-Verilog-blue) ![Simulator](https://img.shields.io/badge/simulated%20with-Icarus%20Verilog%2012-success) ![Course](https://img.shields.io/badge/course-EEM4005-orange) ![Style](https://img.shields.io/badge/modelling-behavioral-8957e5) ![Tests](https://img.shields.io/badge/self--checking%20tests-16%20passed-brightgreen)
 
